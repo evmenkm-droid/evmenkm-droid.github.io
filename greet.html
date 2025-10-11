@@ -1,0 +1,19 @@
+<!doctype html>
+<html>
+    <body>
+        <ul>
+            <li><a href="index.html">TSPU</a></li>
+            <li><a href="color.html">Color</a>/li>
+        </ul>
+        <form onsubmit="greet(); return false;">
+            <input type="text" id="name">
+            <input type="submit">
+        </form>
+        <script>
+            function greet()
+            {
+                alert("Hello" + document.querySelector("name").value);
+            }
+        </script>
+    </body>
+</html>
